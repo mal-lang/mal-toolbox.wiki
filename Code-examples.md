@@ -20,7 +20,7 @@ from maltoolbox.language import LanguageGraph
 
 # You can load language from .mar archives (created with 'malc')
 # or directly from .mal-files
-file_path = "../resources/org.mal-lang.coreLang-1.0.0.mar"
+file_path = "org.mal-lang.coreLang-1.0.0.mar"
 corelang_graph = LanguageGraph.load_from_file(file_path)
 
 # Create an empty model from the language
