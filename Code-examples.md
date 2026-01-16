@@ -1,4 +1,6 @@
-# Creating a MAL Model using the mal-gui
+# Model creation
+
+## Creating a MAL Model using the mal-gui
 
 1. Install [mal-gui](https://github.com/mal-lang/mal-gui/).
 2. Launch mal-gui using the command `malgui` from command line and select your language.
@@ -6,7 +8,7 @@
 4. Export the model to either .yml or .json (you can export scenario files as well, this is for the `mal-simulator`)
 
 
-# Create a MAL Model programatically
+## Create a MAL Model programatically
 
 1. Load your language using maltoolbox.language.LanguageGraph.
 2. Use the maltoolbox.model.Model class to create a model and add assets.
@@ -37,4 +39,24 @@ app1.add_associated_assets(fieldname='appExecutedApps', assets={app2})
 
 # Save your model for later use
 model.save_to_file('model.yml')
+```
+
+# Attack Graph generation
+
+```python
+
+from maltoolbox.attackgraph import create_attack_graph
+
+# The .mar archive created with `malc`
+lang_file = "../resources/org.mal-lang.coreLang-1.0.0.mar" 
+
+# The model file created by maltoolbox
+model_file = "../resources/model.yml"
+
+# Generate attack graph from language + model
+attack_graph = create_attack_graph(lang_file, model_file)
+
+# Save your attack graph for later use
+attack_graph.save_to_file('attack_graph.yml')
+
 ```
