@@ -6,7 +6,7 @@
 4. Export the model to either .yml or .json (you can export scenario files as well, this is for the `mal-simulator`)
 
 
-# Create a MAL Model programatically using the mal-toolbox package
+# Create a MAL Model programatically
 
 1. Load your language using maltoolbox.language.LanguageGraph.
 2. Use the maltoolbox.model.Model class to create a model and add assets.
