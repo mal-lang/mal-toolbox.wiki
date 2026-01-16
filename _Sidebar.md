@@ -7,5 +7,5 @@
 - [AttackGraph](https://github.com/mal-lang/mal-toolbox/wiki/MAL-Toolbox-concepts#attackgraph)
 ## [Config](config)
 ## [Code Examples](code-examples)
-## [Command Line Client](command-line-client)
+## [Command Line Interface](command-line-interface)
 ## [API documentation](https://github.com/mal-lang/mal-toolbox/wiki/API-documentation)
