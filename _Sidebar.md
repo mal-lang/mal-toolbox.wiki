@@ -5,4 +5,5 @@
 - [LanguageGraph](https://github.com/mal-lang/mal-toolbox/wiki/MAL-Toolbox-concepts#languagegraph)
 - [Model](https://github.com/mal-lang/mal-toolbox/wiki/MAL-Toolbox-concepts#model)
 - [AttackGraph](https://github.com/mal-lang/mal-toolbox/wiki/MAL-Toolbox-concepts#attackgraph)
+## [Code Examples](Code Examples)
 ## [API documentation](https://github.com/mal-lang/mal-toolbox/wiki/API-documentation)
