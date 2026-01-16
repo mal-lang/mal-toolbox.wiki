@@ -12,7 +12,7 @@
 2. Use the maltoolbox.model.Model class to create a model and add assets.
 3. Add associations to your assets using `asset.add_associated_assets`.
 
-```
+```python
 """Run the script from this directory"""
 
 from maltoolbox.model import Model
