@@ -1,5 +1,3 @@
-# Model creation
-
 ## Creating a MAL Model using the mal-gui
 
 1. Install [mal-gui](https://github.com/mal-lang/mal-gui/).
@@ -41,7 +39,7 @@ app1.add_associated_assets(fieldname='appExecutedApps', assets={app2})
 model.save_to_file('model.yml')
 ```
 
-# Attack Graph generation
+## Generate attack graph from model
 
 ```python
 
