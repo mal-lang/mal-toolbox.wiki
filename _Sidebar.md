@@ -1,4 +1,4 @@
-# MAL Simulator Pages
+# MAL Toolbox Pages
 
 ## [Home](Home)
 ## [Concepts](https://github.com/mal-lang/mal-toolbox/wiki/MAL-Toolbox-concepts)
