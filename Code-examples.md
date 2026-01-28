@@ -1,5 +1,5 @@
 ## Compile a MAL Language (Legacy)
-It is marked as legacy because compiling a mal-lang in this manner is no longer recommended. Now, it is recommended to load the language directly from .mal files (go to Create a MAL Model) into the mal-toolbox. However, this compilation is still supported.
+Compiling a mal-lang in this manner is no longer recommended. Now, it is recommended to load the language directly from .mal files (go to Create a MAL Model) into the mal-toolbox. However, this compilation is still supported.
 ### Prerequisites:
 - Install [maltoolbox](https://github.com/mal-lang/mal-toolbox)
 - Create/download a MAL language in .mal file(s)
