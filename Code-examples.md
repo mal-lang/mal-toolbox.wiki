@@ -187,8 +187,8 @@ See [example script](https://github.com/mal-lang/mal-toolbox-tutorial/blob/main/
 
 Prerequisites:
 - [MAL Simulator](https://github.com/mal-lang/mal-simulator)
-- A MAL Language [Compiling a MAL Lanugage](compile_language.md).
-- A model file (.yml/.json) - [Creating a MAL model](create_model.md).
+- A MAL Language.
+- A model file (.yml/.json).
 
 ### Option 1: Scenario file
 
