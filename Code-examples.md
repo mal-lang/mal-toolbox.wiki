@@ -71,7 +71,7 @@ You can change log level, log file, and output file paths.
 
 ### Prerequisites:
 - You have [mal-toolbox](https://github.com/mal-lang/mal-toolbox) installed.
-- You have a language compiled language with `malc` or a file with a `mal` extension.
+- A MAL language (.mal or .mar-file).
 
 ### Creating a MAL Model using the mal-gui
 
@@ -93,7 +93,7 @@ See [example script](https://github.com/mal-lang/mal-toolbox-tutorial/blob/main/
 
 Prerequisites:
 - [MAL Toolbox](https://github.com/mal-lang/mal-toolbox)
-- A compiled MAL Language or a .mal-file.
+- A MAL language (.mal or .mar-file).
 - A model file (.yml/.json).
 
 ### Option 1: Using the MAL Toolbox cli
