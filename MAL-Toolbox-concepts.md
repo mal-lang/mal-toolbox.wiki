@@ -75,7 +75,7 @@ The model file contains metadata, assets, and optionally attackers. It is NOT su
 # AttackGraph
 From a Model it is possible to create a `maltoolbox.attackgraph.AttackGraph`.
 
-The point of the AttackGraph is to give an abstraction that shows each step an attacker or defender can take. The AttackGraph and its nodes can be used in the [MAL-Simulator](https://github.com/mal-lang/mal-simulator) to simulate attacks by running attacker agents or defender agents which perform their respective actions.
+The AttackGraph is a graph structure containing each step an attacker or defender can take. The AttackGraph and its nodes can be used in the [MAL-Simulator](https://github.com/mal-lang/mal-simulator) to simulate attacks by running attacker agents or defender agents which perform their respective actions.
 
 While a Model consists of assets and associations, an AttackGraph instead contains `AttackGraphNode`s. The AttackGraphNode can be an attack or defense step (defined in the MAL language for each type of asset).
 
