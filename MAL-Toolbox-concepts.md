@@ -77,13 +77,23 @@ From a Model it is possible to create a `maltoolbox.attackgraph.AttackGraph`.
 
 The AttackGraph is a graph structure containing each step an attacker or defender can take. The AttackGraph and its nodes can be used in the [MAL-Simulator](https://github.com/mal-lang/mal-simulator) to simulate attacks by running attacker agents or defender agents which perform their respective actions.
 
-While a Model consists of assets and associations, an AttackGraph instead contains `AttackGraphNode`s. The AttackGraphNode can be an attack or defense step (defined in the MAL language for each type of asset).
+While a Model consists of assets and associations, an AttackGraph instead contains `AttackGraphNode`s with connections between each other. The AttackGraphNode can be an attack or defense step (defined in the MAL language for each type of asset). 
 
 ## AttackGraphNode
 
-An AttackGraphNode is an attack step, a defense step or an 'exist' step.
+An AttackGraphNode is an attack step, a defense step or an exist step.
 An attack step represents an action that an attacker can perform, and a defense step represents a protection mechanism that if enabled limits the attackers possible actions.
 
+- Attack step
+  - Can be of type `AND` or `OR`
+  - `AND` attack steps are reachable by an attacker if it reached all of the node parents
+  -  `OR` attack steps are reachable by an attacker if it reached any of the node parents
+
+- Defense step
+  - If the defense step is enabled it will block any `AND`-steps that it points to in the graph
+
+- Exist step
+  - TODO
 
 ## Generating an AttackGraph
 If you already have an instance model file and .mal/.mar, the easiest way to create an AttackGraph is to use the wrapper `maltoolbox.attackgraph.create_attack_graph()` which combines all steps from the model file to the AttackGraph:
