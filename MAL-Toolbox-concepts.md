@@ -1,5 +1,5 @@
 # LanguageGraph
-The `maltoolbox.language.languagegraph.LanguageGraph` contains a graph representation of the MAL language that is loaded. [Read more about MAL](https://mal-lang.org/).
+The `maltoolbox.language.languagegraph.LanguageGraph` contains a graph representation of the MAL language that is loaded. The loaded MAL language needs to abide to the [MAL Specification](https://github.com/mal-lang/mal-documentation/wiki/1.-MAL-Syntax/).
 
 It will also contain a language specification, which is a dictionary containing the language (asset types, association types, and attack steps).
 
