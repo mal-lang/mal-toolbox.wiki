@@ -17,5 +17,3 @@ The MAL-toolbox CLI supports visualizing an attack graph in `graphviz` and `neo4
 ### Option 3: Visualize Model + Attack Graph programatically
 - Create/find a MAL model language file (.mal)
 - Create/find a model file (.py)
-
-See [example script](https://github.com/mal-lang/mal-toolbox-tutorial/blob/main/guides/scripts/visualize.py).
