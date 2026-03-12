@@ -38,7 +38,7 @@ from maltoolbox.language import LanguageGraph
 lang_graph = LanguageGraph.load_from_file(lang_file_path)
 ```
 
-With existing model instance file ([see example](https://github.com/mal-lang/mal-toolbox-tutorial/blob/main/res/mal-toolbox/common/simple_example_model.yml)):
+With existing model instance file:
 
 ```python
 from maltoolbox.model import Model
@@ -64,7 +64,7 @@ asset2 = instance_model.add_asset('Application', 'Application2')
 asset1.add_associated_assets('appExecutedApps', asset2)
 ```
 
-For more info on how to use MAL Toolbox, refer to the [tutorial repo](https://github.com/mal-lang/mal-toolbox-tutorial).
+For more info on how to use MAL Toolbox, refer to the [mal-tutorials repo](https://github.com/mal-lang/mal-tutorials).
 
 ## The instance model file
 The model file contains metadata, assets, and optionally attackers. It is NOT suggested to add attackers to model files since this will be deprecated.
