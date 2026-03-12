@@ -87,7 +87,7 @@ You can change log level, log file, and output file paths.
 2. Use the maltoolbox.model.Model class to create a model and add assets.
 3. Add associations to your assets using `asset.add_associated_assets`.
 
-See [example script](https://github.com/mal-lang/mal-toolbox-tutorial/blob/main/guides/scripts/create_model.py).
+See how in this [tutorial](https://github.com/mal-lang/mal-tutorials/blob/main/tutorials/tutorial2/model-tutorial.md). 
 
 ## Generating an AttackGraph
 
@@ -119,7 +119,7 @@ The default logging directory is './logs' in the directory where the maltoolbox 
 
 Use `maltoolbox.attackgraph.create_attack_graph`
 
-See [example script](https://github.com/mal-lang/mal-toolbox-tutorial/blob/main/guides/scripts/generate_attack_graph.py).
+See how in this [tutorial](https://github.com/mal-lang/mal-tutorials/blob/main/tutorials/tutorial1/language-model-tutorial.md#create-an-attack-graph).
 
 ## Run a simulation
 You can refer to the [mal-simulator Wiki](https://github.com/mal-lang/mal-simulator/wiki).
