@@ -3,7 +3,7 @@
 #### Prerequisites
 - Create/find a MAL model file (.yml/.json)
 
-Install and use [mal-gui](https://github.com/mal-lang/mal-gui) to load your model file (.yml or .json).
+Install and use [mal-gui](https://github.com/mal-lang/mal-gui) to load your model file (.yml or .json). You can follow [this tutorial](https://github.com/mal-lang/mal-tutorials/blob/main/tutorials/tutorial3/mal-gui-tutorial.md).
 
 ### Option 2: Visualize Model + Attack Graph with maltoolbox CLI
 #### Prerequisites
