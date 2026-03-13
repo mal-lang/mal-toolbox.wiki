@@ -67,10 +67,11 @@ asset1.add_associated_assets('appExecutedApps', asset2)
 For more info on how to use MAL Toolbox, refer to the [mal-tutorials repo](https://github.com/mal-lang/mal-tutorials).
 
 ## The instance model file
-The model file contains metadata, assets, and optionally attackers. It is NOT suggested to add attackers to model files since this will be deprecated.
+The model file contains metadata, assets, associations. (Optionally also attacker can be added, but this is NOT recommended and support for this will be deprecated over time.)
 - _metadata_ is to keep track of the version of the toolbox and the language used.
 - _assets_ contain all the assets in your instance model.
-- _attackers_ contain attackers' entrypoints (If you plan to run simulations, please use the scenario file instead of the model file to define entrypoints)
+- _associations_ define how the assets in your instance model are related.
+- (_attackers_ contain attackers' entrypoints. If you plan to run simulations, please use the scenario file instead of the model file to define entrypoints)
 
 # AttackGraph
 From a Model it is possible to create a `maltoolbox.attackgraph.AttackGraph`.
