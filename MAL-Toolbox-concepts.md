@@ -18,7 +18,7 @@ With a MAL language (e.g., [coreLang](https://github.com/mal-lang/coreLang)) def
 ## Assets and associations
 A model consists of assets and associations.
 - An asset is an instance of an asset type (`LanguageGraphAsset`)
-- An association is a relation between two or more assets (an instance of a `LanguageGraphAssociation`)
+- An association is a relation between two assets (an instance of a `LanguageGraphAssociation`)
 
 The MAL language defines which assets can have an association with each other and what the ‘field names’ between them are called.
 
