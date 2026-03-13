@@ -20,9 +20,9 @@ A model consists of assets and associations.
 - An asset is an instance of an asset type (`LanguageGraphAsset`)
 - An association is a relation between two assets (an instance of a `LanguageGraphAssociation`)
 
-The MAL language defines which assets can have an association with each other and what the ‘field names’ between them are called.
+The MAL language defines which assets can have an association with each other and what the ‘role names’ between them are called.
 
-**Example**: _Application_ is an asset type defined in the MAL Language coreLang. The association _AppExecution_ is defined in coreLang. It can exist between _Application_ and _Application_ through field names _hostApp_ and _appExecutedApps_, this is defined in the MAL language coreLang, but can look different in other MAL languages.
+**Example**: _Application_ is an asset type defined in the MAL Language coreLang. The association _AppExecution_ is defined in coreLang. It can exist between _Application_ and _Application_ through role names _hostApp_ and _appExecutedApps_, this is defined in the MAL language coreLang, and varies with the MAL language definition.
 
 ## Load/create a model
 ### With the MAL GUI
