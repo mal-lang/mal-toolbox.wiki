@@ -82,19 +82,9 @@ While a Model consists of assets and associations, an AttackGraph instead contai
 
 ## AttackGraphNode
 
-An AttackGraphNode is an attack step, a defense step or an exist step.
-An attack step represents an action that an attacker can perform, and a defense step represents a protection mechanism that if enabled limits the attackers possible actions.
+An AttackGraphNode is an attack step (of type `AND` or `OR`), a defense step, an exist step, or a non-exist step.
+An attack step represents an action that an attacker can perform, and defense/exist/non-exist steps represents some protection mechanism that if enabled limits the attackers possible actions.
 
-- Attack step
-  - Can be of type `AND` or `OR`
-  - `AND` attack steps are reachable by an attacker if it reached all of the node parents
-  -  `OR` attack steps are reachable by an attacker if it reached any of the node parents
-
-- Defense step
-  - If the defense step is enabled it will block any `AND`-steps that it points to in the graph
-
-- Exist step
-  - TODO
 
 ## Generating an AttackGraph
 If you already have an instance model file and .mal/.mar, the easiest way to create an AttackGraph is to use the wrapper `maltoolbox.attackgraph.create_attack_graph()` which combines all steps from the model file to the AttackGraph:
