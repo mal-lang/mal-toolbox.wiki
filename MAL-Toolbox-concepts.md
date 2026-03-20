@@ -1,5 +1,10 @@
+# MALCompiler
+
+The MALCompiler loads a MAL language and generates a language specification which is used to create a LanguageGraph.
+The MALCompiler is a visitor parser which uses [tree-sitter-mal](https://github.com/mal-lang/tree-sitter-mal).
+
 # LanguageGraph
-The `maltoolbox.language.languagegraph.LanguageGraph` contains a graph representation of the MAL language that is loaded. The loaded MAL language needs to abide to the [MAL Specification](https://github.com/mal-lang/mal-specification/wiki/MAL-Syntax).
+The `maltoolbox.language.languagegraph.LanguageGraph` is a graph representation of the MAL language that is loaded. The loaded MAL language needs to abide to the [MAL Specification](https://github.com/mal-lang/mal-specification/wiki/MAL-Syntax).
 
 It will also contain a language specification, which is a dictionary containing the language (asset types, association types, and attack steps).
 
